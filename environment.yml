@@ -1,0 +1,20 @@
+name: census
+channels:
+  - conda-forge
+dependencies:
+  - fiona
+  - numpy
+  - pandas
+  - scipy
+  - pyogrio
+  - ipykernel
+  - matplotlib
+  - python=3.12
+  - jupyterlab
+  - shapely
+  - geopandas
+  - pyarrow
+  - openpyxl
+  - seaborn
+  - python-docx
+prefix: C:\Users\jmccall\AppData\Local\miniforge3\envs\census
